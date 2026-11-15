@@ -1,6 +1,6 @@
 {
   "name": "tiny-worked-time",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tracks worked and overtime hours from shifts, with unpaid breaks and rounding.",
   "type": "module",
   "main": "src/index.js",
